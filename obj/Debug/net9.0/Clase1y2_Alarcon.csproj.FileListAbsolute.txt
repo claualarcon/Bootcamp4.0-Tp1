@@ -1,0 +1,14 @@
+C:\Bootcamp4-0\Clase1y2_Alarcon\bin\Debug\net9.0\Clase1y2_Alarcon.exe
+C:\Bootcamp4-0\Clase1y2_Alarcon\bin\Debug\net9.0\Clase1y2_Alarcon.deps.json
+C:\Bootcamp4-0\Clase1y2_Alarcon\bin\Debug\net9.0\Clase1y2_Alarcon.runtimeconfig.json
+C:\Bootcamp4-0\Clase1y2_Alarcon\bin\Debug\net9.0\Clase1y2_Alarcon.dll
+C:\Bootcamp4-0\Clase1y2_Alarcon\bin\Debug\net9.0\Clase1y2_Alarcon.pdb
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.AssemblyInfoInputs.cache
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.AssemblyInfo.cs
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.csproj.CoreCompileInputs.cache
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.dll
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\refint\Clase1y2_Alarcon.dll
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.pdb
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\Clase1y2_Alarcon.genruntimeconfig.cache
+C:\Bootcamp4-0\Clase1y2_Alarcon\obj\Debug\net9.0\ref\Clase1y2_Alarcon.dll
